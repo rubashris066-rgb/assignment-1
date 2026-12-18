@@ -1,0 +1,84 @@
+Week 1 – Assignments (C Programming)
+1. Print "Hello World"
+#include <stdio.h>
+int main()
+{
+    printf("Hello World");
+    return 0;
+}
+Output:
+Hello World
+2. Find Sum of Two Numbers
+#include <stdio.h>
+int main()
+{
+    int a = 10, b = 20, sum;
+    sum = a + b;
+    printf("Sum = %d", sum);
+    return 0;
+}
+Output:
+Sum = 30
+3. Check Even or Odd
+#include <stdio.h>
+int main()
+{
+    int n = 7;
+    if(n % 2 == 0)
+        printf("Even");
+    else
+        printf("Odd");
+    return 0;
+}
+Output:
+Odd
+4. Print Fibonacci Series up to n Terms
+#include <stdio.h>
+int main()
+{
+    int n = 7, a = 0, b = 1, c;
+    for(int i = 1; i <= n; i++)
+    {
+        printf("%d ", a);
+        c = a + b;
+        a = b;
+        b = c;
+    }
+    return 0;
+}
+Output:
+0 1 1 2 3 5 8
+Week 1 – Mini Project
+Simple Calculator Using Switch Case
+#include <stdio.h>
+int main()
+{
+    int a = 20, b = 10;
+    char op = '+';
+
+    switch(op)
+    {
+        case '+':
+            printf("Sum = %d", a + b);
+            break;
+
+        case '-':
+            printf("Subtraction = %d", a - b);
+            break;
+
+        case '*':
+            printf("Multiplication = %d", a * b);
+            break;
+
+        case '/':
+            printf("Division = %d", a / b);
+            break;
+
+        default:
+            printf("Invalid Operator");
+    }
+    return 0;
+}
+Output:
+Sum = 30
+Week 1 assignments and mini project completed!
